@@ -19,5 +19,6 @@ public class Main {
 
         String fullname1 = "Иванов Семён Семёнович";
         System.out.printf("Данные ФИО сотрудника - " + fullname1.replace('ё', 'e'));
+        System.out.printf("end");
         }
     }
